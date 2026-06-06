@@ -1,0 +1,1 @@
+# Automated-Smart-Industrial-waste-Management-System
